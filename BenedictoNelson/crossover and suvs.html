@@ -1,0 +1,162 @@
+<html>
+<head>
+<meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="crossover and suvs.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title></title>
+</head>
+<body>
+  <div class="navigation">
+  <h1 ></h1>
+ <img src="images/logo.webp" alt="Logo" class="pic02">
+ <ul>
+	<li><a href="index.html" ><i class="fas fa-home"></i> HOME</a></li>
+    <li><a href="models.html "class="active-link"><i class="fa fa-car"></i></i>MODELS</a></li>
+	<li><a href="services.html"><i class="fa fa-cog"></i> SERVICES</a></li>
+	<li><a href="contact.html"><i class="fa fa-phone"></i> CONTACT</a></li>
+	<li><a href="about.html"><i class="fa-solid fa-circle-info"></i> ABOUT</a></li>
+ </ul>
+ </div>
+<div class="supercar-collection">
+  <h2>DISCOVER YOUR DREAM CAR</h2>
+   <div class="category-buttons">
+            <ul>
+                <li><a href="all.html" class="category">All</a></li>
+                <li><a href="crossover and suvs.html" class="category active">CROSSOVER AND SUVS</a></li>
+                <li><a href="sportscars.html" class="category">SPORTS CARS</a></li>
+                <li><a href="sedan.html" class="category">SEDAN & HATCHBACK</a></li>
+            </ul>
+        </div>
+
+ <div class="mazda-models">
+
+    <input type="radio" name="carModal" id="noCar" hidden checked>
+    <input type="radio" name="carModal" id="carCX5-1" hidden>
+    <input type="radio" name="carModal" id="carCX30-1" hidden>
+    <input type="radio" name="carModal" id="carCX60-1" hidden>
+    <input type="radio" name="carModal" id="carCX90-1" hidden>
+    
+
+    <div class="models-grid">
+
+      <div class="model-card">
+        <img src="images/Mazda CX-5.webp" alt="CX-5">
+        <h3>MAZDA CX-5</h3>
+        <p>₱2,350,000 – ₱2,500,000</p>
+        <label for="carCX5-1" class="explore-btn">Explore Details</label>
+      </div>
+
+      <div class="model-card">
+        <img src="images/Mazda CX-30.webp" alt="CX-30">
+        <h3>MAZDA CX-30</h3>
+        <p>₱1,990,000</p>
+        <label for="carCX30-1" class="explore-btn">Explore Details</label>
+      </div>
+
+      <div class="model-card">
+        <img src="images/mazda cx60.jpg" alt="CX-60">
+        <h3>MAZDA CX-60</h3>
+        <p>₱2,890,000 – ₱3,290,000</p>
+        <label for="carCX60-1" class="explore-btn">Explore Details</label>
+      </div>
+
+      <div class="model-card">
+        <img src="images/mazda cx90.jpg" alt="CX-90">
+        <h3>MAZDA CX-90</h3>
+        <p>₱3,680,000 – ₱4,090,000</p>
+        <label for="carCX90-1" class="explore-btn">Explore Details</label>
+      </div>
+
+    </div> <div id="carModalWrapper" class="modal">
+     <div class="modal-content">
+    <label for="noCar" class="modal-close">&times;</label>
+
+ <div class="car-details" id="detailsCX5">
+                        <img src="images/Mazda CX-5.webp" alt="CX-5">
+                        <h4>MAZDA CX-5: The Balanced SUV</h4>
+                        <p class="desc">The perfect harmony of performance, safety, and versatility. Now with enhanced i-Activsense safety features for peace of mind.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Driving:</strong> i-Activ All-Wheel Drive for superior grip on any road surface.</div>
+                            <div class="info-item"><strong>Luxury:</strong> Power Tailgate, Nappa Leather seats, and Electric Sunroof.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-bolt"></i> 2.5L AWD Skyactiv-G</li>
+                            <li><i class="fa fa-road"></i> i-Activ All-Wheel Drive</li>
+                            <li><i class="fa fa-expand"></i> 442L Cargo Capacity</li>
+                        </ul>
+                      
+                        <div class="slide-buttons">
+                            <label for="carCX90-1" class="prev-btn">Previous</label>
+                            <label for="carCX30-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+
+                    <div class="car-details" id="detailsCX30">
+                        <img src="images/Mazda CX-30.webp" alt="CX-30">
+                        <h4>MAZDA CX-30: Boldly Proportioned</h4>
+                        <p class="desc">A sleek crossover that sits perfectly between a hatchback and an SUV. Designed for those who seek adventure without compromise.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Concept:</strong> "Sleekness of a Coupe, Toughness of an SUV."</div>
+                            <div class="info-item"><strong>Highlight:</strong> 175mm Ground Clearance for urban and light off-road flexibility.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-bolt"></i> 2.0L Skyactiv-G</li>
+                            <li><i class="fa fa-shield-halved"></i> G-Vectoring Control Plus</li>
+                            <li><i class="fa fa-mobile-screen"></i> 8.8-inch Mazda Connect</li>
+                        </ul>
+                       
+                        <div class="slide-buttons">
+                            <label for="carCX5-1" class="prev-btn">Previous</label>
+                            <label for="carCX60-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+
+                   
+<div class="car-details" id="detailsCX60">
+                        <img src="images/mazda cx60.jpg" alt="CX-60">
+                        <h4>MAZDA CX-60: The Future is Here</h4>
+                        <p class="desc">Mazda’s first Large Product Group entry. Featuring a rear-wheel-drive bias platform for a sports-car-like SUV feel.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Hybrid:</strong> 48V Mild-Hybrid system for smooth power delivery and economy.</div>
+                            <div class="info-item"><strong>Premium:</strong> Takumi and Homura trims featuring Japanese aesthetics.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-bolt"></i> 3.3L Inline-6 Turbo or PHEV</li>
+                            <li><i class="fa fa-gear"></i> 8-Speed Automatic Transmission</li>
+                            <li><i class="fa fa-id-card"></i> Driver Personalization System</li>
+                        </ul>
+               
+                        <div class="slide-buttons">
+                            <label for="carCX30-1" class="prev-btn">Previous</label>
+                            <label for="carCX90-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+
+                    <div class="car-details" id="detailsCX90">
+                        <img src="images/mazda cx90.jpg" alt="CX-90">
+                        <h4>MAZDA CX-90: Masterpiece of Engineering</h4>
+                        <p class="desc">The most powerful Mazda ever built. An 8-seater masterpiece designed to elevate every journey into a first-class experience.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Design:</strong> Extended wheelbase for maximum presence and interior space.</div>
+                            <div class="info-item"><strong>Safety:</strong> i-Activsense with See-Through View 360 Camera.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-bolt"></i> 3.3L e-Skyactiv G Turbo (Inline-6)</li>
+                            <li><i class="fa fa-gauge-high"></i> 284 PS / 450 Nm Torque</li>
+                            <li><i class="fa fa-gem"></i> Maple Wood & Kakenui Stitching Interior</li>
+                        </ul>
+                       
+                        <div class="slide-buttons">
+                            <label for="carCX60-1" class="prev-btn">Previous</label>
+                            <label for="carCX5-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+</div>
+</div>
+
+
+
+
+</body>
+
+</html>

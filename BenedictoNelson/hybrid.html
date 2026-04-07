@@ -1,0 +1,162 @@
+<html>
+<head>
+<meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="hybrid.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title></title>
+</head>
+<body>
+  <div class="navigation">
+  <h1 ></h1>
+ <img src="images/logo.webp" alt="Logo" class="pic02">
+ <ul>
+	<li><a href="index.html" ><i class="fas fa-home"></i> HOME</a></li>
+    <li><a href="models.html "class="active-link"><i class="fa fa-car"></i></i>MODELS</a></li>
+	<li><a href="services.html"><i class="fa fa-cog"></i> SERVICES</a></li>
+	<li><a href="contact.html"><i class="fa fa-phone"></i> CONTACT</a></li>
+	<li><a href="about.html"><i class="fa-solid fa-circle-info"></i> ABOUT</a></li>
+ </ul>
+ </div>
+<div class="supercar-collection">
+  <h2>DISCOVER YOUR DREAM CAR</h2>
+   <div class="category-buttons">
+            <ul>
+                <li><a href="all.html" class="category active">All</a></li>
+                <li><a href="crossover and suvs.html" class="category">CROSSOVER AND SUVS</a></li>
+                <li><a href="sportscars.html" class="category">SPORTS CARS</a></li>
+                <li><a href="sedan.html" class="category">SEDAN & HATCHBACK</a></li>
+            </ul>
+        </div>
+
+
+<div class="mazda-models">
+
+    <input type="radio" name="carModal" id="noCar" hidden checked>
+    <input type="radio" name="carModal" id="carMazda2-1" hidden>
+    <input type="radio" name="carModal" id="carMazda3-1" hidden>
+    <input type="radio" name="carModal" id="carCX60-1" hidden>
+    <input type="radio" name="carModal" id="carCX90-1" hidden>
+
+    <div class="models-grid">
+      
+      <div class="model-card">
+        <img src="images/Mazda2.webp" alt="Mazda2">
+        <h3>MAZDA 2</h3>
+        <p>₱1,250,000</p>
+        <label for="carMazda2-1" class="explore-btn">Explore Details</label>
+      </div>
+
+      <div class="model-card">
+        <img src="images/Mazda3.webp" alt="Mazda3">
+        <h3>MAZDA 3</h3>
+        <p>₱1,695,000 – ₱1,800,000</p>
+        <label for="carMazda3-1" class="explore-btn">Explore Details</label>
+      </div>
+
+      <div class="model-card">
+        <img src="images/mazda cx60.jpg" alt="CX-60">
+        <h3>MAZDA CX-60</h3>
+        <p>₱2,890,000 – ₱3,290,000</p>
+        <label for="carCX60-1" class="explore-btn">Explore Details</label>
+      </div>
+
+      <div class="model-card">
+        <img src="images/mazda cx90.jpg" alt="CX-90">
+        <h3>MAZDA CX-90</h3>
+        <p>₱3,680,000 – ₱4,090,000</p>
+        <label for="carCX90-1" class="explore-btn">Explore Details</label>
+      </div>
+
+      </div> <div id="carModalWrapper" class="modal">
+     <div class="modal-content">
+    <label for="noCar" class="modal-close">&times;</label>
+
+    <div class="car-details" id="detailsMazda2">
+                        <img src="images/Mazda2.webp" alt="Mazda2">
+                        <h4>MAZDA2: The Spirited Hatch</h4>
+                        <p class="desc">A compact powerhouse designed for the urban explorer. The Mazda2 blends nimble handling with unexpected sophistication.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Tech:</strong> G-Vectoring Control Plus, Apple CarPlay™ & Android Auto™</div>
+                            <div class="info-item"><strong>Comfort:</strong> Sport Mode, Active Driving Display, and Leather-wrapped steering wheel.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-bolt"></i> 1.5L Skyactiv-G Engine</li>
+                            <li><i class="fa fa-gauge-high"></i> 110 PS / 144 Nm Torque</li>
+                            <li><i class="fa fa-gas-pump"></i> Exceptional Fuel Efficiency (18-20 km/L)</li>
+                        </ul>
+                       
+                        <div class="slide-buttons">
+                            <label for="carCX90-1" class="prev-btn">Previous</label>
+                            <label for="carMazda3-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+
+                    <div class="car-details" id="detailsMazda3">
+                        <img src="images/Mazda3.webp" alt="Mazda3">
+                        <h4>MAZDA3: Art in Motion</h4>
+                        <p class="desc">Winner of the World Car Design of the Year. Every line of the Mazda3 is crafted to evoke a sense of movement, even at a standstill.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Interior:</strong> Human-centric cabin design with premium soft-touch materials.</div>
+                            <div class="info-item"><strong>Safety:</strong> i-Activsense including Smart Brake Support and Lane Keep Assist.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-bolt"></i> 2.0L Skyactiv-G + M Hybrid</li>
+                            <li><i class="fa fa-gauge-high"></i> 164 PS / 213 Nm Torque</li>
+                            <li><i class="fa fa-music"></i> 12-Speaker Bose® Sound System</li>
+                        </ul>
+                 
+                        <div class="slide-buttons">
+                            <label for="carMazda2-1" class="prev-btn">Previous</label>
+                            <label for="carCX60-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+
+<div class="car-details" id="detailsCX60">
+                        <img src="images/mazda cx60.jpg" alt="CX-60">
+                        <h4>MAZDA CX-60: The Future is Here</h4>
+                        <p class="desc">Mazda’s first Large Product Group entry. Featuring a rear-wheel-drive bias platform for a sports-car-like SUV feel.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Hybrid:</strong> 48V Mild-Hybrid system for smooth power delivery and economy.</div>
+                            <div class="info-item"><strong>Premium:</strong> Takumi and Homura trims featuring Japanese aesthetics.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-bolt"></i> 3.3L Inline-6 Turbo or PHEV</li>
+                            <li><i class="fa fa-gear"></i> 8-Speed Automatic Transmission</li>
+                            <li><i class="fa fa-id-card"></i> Driver Personalization System</li>
+                        </ul>
+               
+                        <div class="slide-buttons">
+                            <label for="carMazda3-1" class="prev-btn">Previous</label>
+                            <label for="carCX90-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+
+                    <div class="car-details" id="detailsCX90">
+                        <img src="images/mazda cx90.jpg" alt="CX-90">
+                        <h4>MAZDA CX-90: Masterpiece of Engineering</h4>
+                        <p class="desc">The most powerful Mazda ever built. An 8-seater masterpiece designed to elevate every journey into a first-class experience.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Design:</strong> Extended wheelbase for maximum presence and interior space.</div>
+                            <div class="info-item"><strong>Safety:</strong> i-Activsense with See-Through View 360 Camera.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-bolt"></i> 3.3L e-Skyactiv G Turbo (Inline-6)</li>
+                            <li><i class="fa fa-gauge-high"></i> 284 PS / 450 Nm Torque</li>
+                            <li><i class="fa fa-gem"></i> Maple Wood & Kakenui Stitching Interior</li>
+                        </ul>
+                       
+                        <div class="slide-buttons">
+                            <label for="carCX60-1" class="prev-btn">Previous</label>
+                            <label for="carMazda2-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+
+</div>
+
+
+
+
+
+</body>
+
+</html>

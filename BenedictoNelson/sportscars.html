@@ -1,0 +1,104 @@
+<html>
+<head>
+<meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="sportscars.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title></title>
+</head>
+<body>
+  <div class="navigation">
+  <h1 ></h1>
+ <img src="images/logo.webp" alt="Logo" class="pic02">
+ <ul>
+	<li><a href="index.html" ><i class="fas fa-home"></i> HOME</a></li>
+    <li><a href="models.html "class="active-link"><i class="fa fa-car"></i></i>MODELS</a></li>
+	<li><a href="services.html"><i class="fa fa-cog"></i> SERVICES</a></li>
+	<li><a href="contact.html"><i class="fa fa-phone"></i> CONTACT</a></li>
+	<li><a href="about.html"><i class="fa-solid fa-circle-info"></i> ABOUT</a></li>
+ </ul>
+ </div>
+<div class="supercar-collection">
+  <h2>DISCOVER YOUR DREAM CAR</h2>
+   <div class="category-buttons">
+            <ul>
+                <li><a href="all.html" class="category">All</a></li>
+                <li><a href="crossover and suvs.html" class="category">CROSSOVER AND SUVS</a></li>
+                <li><a href="sportscars.html" class="category active">SPORTS CARS</a></li>
+                <li><a href="sedan.html" class="category">SEDAN & HATCHBACK</a></li>
+            </ul>
+        </div>
+
+ <div class="mazda-models">
+
+    <input type="radio" name="carModal" id="noCar" hidden checked>
+    <input type="radio" name="carModal" id="carMX5-1" hidden>
+    <input type="radio" name="carModal" id="carMX5Rf-1" hidden>
+    
+
+    <div class="models-grid">
+
+      <div class="model-card">
+        <img src="images/mazda mx-5 soft top.jpg" alt="Mazda MX-5">
+        <h3>MAZDA MX-5</h3>
+        <p>₱2,050,000 – ₱2,550,000</p>
+        <label for="carMX5-1" class="explore-btn">Explore Details</label>
+      </div>
+
+      <div class="model-card">
+        <img src="images/mazda mx-5 rf.jpg" alt="Mazda MX-5 RF">
+        <h3>MAZDA MX-5 RF</h3>
+        <p>₱2,350,000 – ₱2,550,000</p>
+        <label for="carMX5Rf-1" class="explore-btn">Explore Details</label>
+      </div>
+
+    </div> <div id="carModalWrapper" class="modal">
+     <div class="modal-content">
+    <label for="noCar" class="modal-close">&times;</label>
+
+<div class="car-details" id="detailsMX5">
+                        <img src="images/mazda mx-5 soft top.jpg" alt="MX-5">
+                        <h4>MAZDA MX-5: Pure Driving Bliss</h4>
+                        <p class="desc">The world's best-selling roadster. Perfectly balanced, lightweight, and ready to turn every corner into a smile.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Physics:</strong> 50:50 weight distribution for perfect handling balance.</div>
+                            <div class="info-item"><strong>Experience:</strong> Open-air driving with a simple one-hand soft-top operation.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-stopwatch"></i> Kinematic Posture Control (KPC)</li>
+                            <li><i class="fa fa-weight-hanging"></i> Ultra-lightweight (Approx 1,000kg)</li>
+                            <li><i class="fa fa-infinity"></i> 6-Speed Manual or Automatic</li>
+                        </ul>
+                       
+                        <div class="slide-buttons">
+                            <label for="carMX5Rf-1" class="prev-btn">Previous</label>
+                            <label for="carMX5Rf-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+
+                    <div class="car-details" id="detailsMX5Rf">
+                        <img src="images/mazda mx-5 rf.jpg" alt="MX-5 RF">
+                        <h4>MAZDA MX-5 RF: Retractable Fastback</h4>
+                        <p class="desc">Combining the thrill of a convertible with the elegant silhouette of a coupe. The roof opens in a mesmerizing 13 seconds.</p>
+                        <div class="info-grid">
+                            <div class="info-item"><strong>Style:</strong> Fastback styling that stays beautiful top-up or top-down.</div>
+                            <div class="info-item"><strong>Interior:</strong> Terracotta Nappa Leather and Bose® Premium Sound.</div>
+                        </div>
+                        <ul class="spec-list">
+                            <li><i class="fa fa-bolt"></i> 2.0L Skyactiv-G (184 PS)</li>
+                            <li><i class="fa fa-gauge-high"></i> high-revving engine (7,500 RPM Redline)</li>
+                            <li><i class="fa fa-stopwatch"></i> Limited Slip Differential (MT only)</li>
+                        </ul>
+                        
+                        <div class="slide-buttons">
+                            <label for="carMX5-1" class="prev-btn">Previous</label>
+                            <label for="carMX5-1" class="next-btn">Next</label>
+                        </div>
+                    </div>
+</div>
+
+
+
+
+</body>
+
+</html>

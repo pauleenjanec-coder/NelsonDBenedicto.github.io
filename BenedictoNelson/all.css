@@ -1,0 +1,699 @@
+*{ margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+	list-style: none;
+	 text-decoration: none;
+	 font-family:'Roboto',sans-serif;
+   font-weight: bold;
+} 
+body{
+  min-height: 100vh;
+  margin: 0;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+.navigation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  height: 70px;
+  background: rgba(18, 18, 18, 0.55);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.55);
+}
+
+
+
+.navigation h1 {
+  display: none;
+}
+
+.pic02 {
+  width: 150px;
+  height: 105px;
+  margin-top: 3px;
+  margin-left: -54px;
+  flex-shrink: 0;
+}
+
+.navigation ul {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  padding: 0;
+  list-style: none;
+}
+
+.navigation li {
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.navigation a {
+  color: #f7f1f1;
+  font-size: 16px;
+  font-family:'Poppins',sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+}
+
+.navigation a:hover,
+.navigation a.active-link {
+  background: #2a1a1f;
+  color: #e63946;
+}
+
+@media (max-width: 900px) {
+  
+  
+  
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+/* =========================================
+   SUPER CAR COLLECTION (Filters Section)
+   ========================================= */
+.supercar-collection {
+  font-family: 'Poppins', sans-serif;
+  padding: 90px 30px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.supercar-collection h2 {
+  font-size: clamp(24px, 5vw, 38px); /* Responsive font size */
+  margin-bottom: 60px;
+  color: #bd4949;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 800;
+  position: relative;
+}
+
+.supercar-collection h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #e63946;
+  margin: 14px auto 0;
+  border-radius: 2px;
+}
+
+.category-buttons ul {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+}
+
+.category {
+  display: inline-block;
+  font-size: 14px;
+  color: #444;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 50px; /* Mas modernong rounded shape */
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.category:hover, .category.active {
+  background: #9e1b32;
+  color: #fff;
+  border-color: #9e1b32;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(158, 27, 50, 0.3);
+}
+
+/* =========================================
+   MAZDA MODELS GRID
+   ========================================= */
+.models-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.model-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  padding: 25px;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid #f0f0f0;
+}
+
+.model-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.model-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain; /* Para hindi ma-stretch ang sasakyan */
+  margin-bottom: 20px;
+  transition: transform 0.4s ease;
+}
+
+.model-card:hover img {
+  transform: scale(1.1);
+}
+
+.model-card h3 {
+  font-size: 1.5rem;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.model-card p {
+  font-weight: 700;
+  color: #9e1b32;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.explore-btn {
+  display: inline-block;
+  padding: 12px 35px;
+  background: #9e1b32;
+  color: #fff;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background: #333;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+/* =========================================
+   MODAL CORE SYSTEM - FIXED
+   ========================================= */
+.modal {
+    background: rgba(0, 0, 0, 0.4) !important;
+    backdrop-filter: blur(15px);
+    display: none; /* Default hidden */
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease;
+}
+
+/* Logic: Ipakita ang modal kapag may naka-check na radio */
+input[name="carModal"]:not(#noCar):checked ~ #carModalWrapper {
+    display: flex;
+}
+
+.modal-content {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(138, 2, 2, 0.3);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 800px;
+    max-height: 95vh; /* Pinaka-importante para sa one-screen fit */
+    padding: 30px !important;
+    border-radius: 25px;
+    position: relative;
+    overflow: hidden; /* Iwas scroll sa main container */
+    display: flex;
+    flex-direction: column;
+    animation: modalPop 0.4s ease;
+}
+
+@keyframes modalPop {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    color: #333;
+    transition: 0.3s;
+    z-index: 100;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: #9e1b32;
+    transform: rotate(90deg);
+}
+
+/* =========================================
+   CAR DETAILS LAYOUT
+   ========================================= */
+.car-details {
+    flex: 1;
+    display: none; /* Controlled by radio logic */
+    overflow-y: auto; /* Dito lang mag-scroll kung sakaling sobrang daming text sa maliit na screen */
+    padding-right: 5px;
+}
+
+/* Desktop Split Layout (Side-by-Side) */
+@media (min-width: 768px) {
+    /* Ang display ay nagiging GRID kapag active base sa radio selectors sa baba */
+    .car-details {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        align-items: center;
+        overflow-y: hidden; /* No scroll sa desktop para fit talaga */
+    }
+
+    /* Ini-enable ang grid layout para sa lahat ng car details kapag active */
+    #carMazda2-1:checked ~ #carModalWrapper #detailsMazda2,
+    #carMazda3-1:checked ~ #carModalWrapper #detailsMazda3,
+    #carCX5-1:checked ~ #carModalWrapper #detailsCX5,
+    #carCX30-1:checked ~ #carModalWrapper #detailsCX30,
+    #carCX8-1:checked ~ #carModalWrapper #detailsCX8,
+    #carCX9-1:checked ~ #carModalWrapper #detailsCX9,
+    #carCX60-1:checked ~ #carModalWrapper #detailsCX60,
+    #carCX90-1:checked ~ #carModalWrapper #detailsCX90,
+    #carMX5-1:checked ~ #carModalWrapper #detailsMX5,
+    #carMX5Rf-1:checked ~ #carModalWrapper #detailsMX5Rf,
+    #carBT50-1:checked ~ #carModalWrapper #detailsBT50 {
+        display: grid !important;
+    }
+
+    .car-details img {
+        width: 100% !important;
+        max-height: 350px !important;
+        margin-bottom: 0 !important;
+    }
+}
+
+/* Image Control */
+.car-details img {
+    display: block;
+    margin: 0 auto 15px;
+    max-height: 200px;
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
+}
+
+/* Typography */
+.car-details h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+    border-left: 6px solid #9e1b32;
+    padding-left: 15px;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.car-details .desc {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #555;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+/* Compact Specification Grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.info-item {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    border: 1px solid #830303;
+}
+
+.info-item strong {
+    color: #9e1b32;
+    display: block;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+/* Pill Tags for Specs */
+.spec-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.spec-list li {
+    font-size: 0.75rem;
+    background: #700303;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.spec-list li i { color: #e63946; }
+
+/* Buttons Positioning */
+.cta-btn {
+    display: block;
+    background: #9e1b32;
+    color: white !important;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+
+.slide-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 1px solid #790505;
+    padding-top: 15px;
+    margin-top: auto; /* Pushes to bottom */
+}
+
+.prev-btn, .next-btn {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.prev-btn {
+    background: #fff;
+    border: 1.5px solid #9e1b32;
+    color: #9e1b32;
+}
+
+.next-btn {
+    background: #333;
+    color: #fff;
+    border: 1.5px solid #333;
+}
+
+.next-btn:hover {
+    background: #000;
+    transform: translateX(3px);
+}
+
+/* Mobile Tweak */
+@media (max-width: 767px) {
+    .modal-content { padding: 20px !important; }
+    .info-grid { grid-template-columns: 1fr; }
+    .car-details h4 { font-size: 1.3rem; }
+}
+
+/* ===== Global responsive override for all non-home pages ===== */
+html, body {
+  min-height: 100%;
+}
+body {
+  margin: 0 !important;
+  min-height: 100vh !important;
+  background: url("images/road2.webp") no-repeat center center fixed !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  overflow-x: hidden !important;
+  padding-top: 86px;
+}
+
+.navigation {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999 !important;
+  min-height: 70px;
+  height: 70px;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px;
+  padding: 0 28px !important;
+  background: rgba(18, 18, 18, 0.58) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.45) !important;
+  border: 0 !important;
+}
+
+.navigation h1 {
+  display: none !important;
+}
+
+.pic02 {
+  position: static !important;
+  width: 150px !important;
+  height: 105px !important;
+  margin: 3px 0 0 -54px !important;
+  flex: 0 0 auto;
+  z-index: 10000 !important;
+}
+
+.navigation ul {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end;
+  gap: 6px;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  list-style: none !important;
+  flex-wrap: nowrap;
+}
+
+.navigation li {
+  margin: 0 !important;
+}
+
+.navigation a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #f7f1f1 !important;
+  font-size: 16px !important;
+  line-height: 1.1;
+  font-family:'Poppins',sans-serif !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+  padding: 8px 14px !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.navigation a:hover,
+.navigation a.active-link {
+  background: #2a1a1f !important;
+  color: #e63946 !important;
+}
+
+.footer {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  margin: 40px 0 0 !important;
+  width: 100%;
+  background: rgba(18, 18, 18, 0.58) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #fff !important;
+  padding: 14px 18px !important;
+  box-shadow: 0 -4px 15px rgba(0,0,0,0.25);
+}
+
+.footer-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.social-icons a {
+  color: #fff !important;
+}
+.social-icons a:hover {
+  color: #9E1B32 !important;
+}
+
+.supercar-collection,
+.services-section,
+.portfolio-wrapper,
+.about-section,
+.about-section2,
+.about-section3 {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 991px) {
+  body {
+    padding-top: 110px;
+    background-attachment: scroll !important;
+  }
+
+  .navigation {
+    min-height: 96px;
+    height: auto;
+    padding: 8px 14px !important;
+    align-items: flex-start !important;
+    flex-wrap: wrap;
+  }
+
+  .pic02 {
+    width: 122px !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  .navigation ul {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .navigation a {
+    font-size: 13px !important;
+    padding: 7px 10px !important;
+  }
+
+  .supercar-collection,
+  .services-section,
+  .portfolio-wrapper,
+  .about-section {
+    padding-top: 20px !important;
+  }
+
+  .about-section2,
+  .about-section3 {
+    margin-top: 0 !important;
+  }
+
+  .about-container,
+  .about-container2,
+  .about-container3 {
+    width: min(92%, 1000px) !important;
+    padding: 28px !important;
+  }
+
+  .about-container h1,
+  .about-container2 h1,
+  .about-container3 h1 {
+    font-size: 32px !important;
+  }
+
+  .about-container p,
+  .about-container2 p,
+  .about-container3 p {
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+  }
+
+  .footer-container {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    padding-top: 124px;
+  }
+
+  .navigation {
+    min-height: 112px;
+  }
+
+  .navigation a {
+    font-size: 12px !important;
+    padding: 6px 8px !important;
+  }
+
+  .footer {
+    padding: 12px !important;
+  }
+}

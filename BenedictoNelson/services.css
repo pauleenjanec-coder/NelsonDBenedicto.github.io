@@ -1,0 +1,531 @@
+/* =========================================
+   GLOBAL RESET & BASE
+   ========================================= */
+*{ margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+	list-style: none;
+	 text-decoration: none;
+	 font-family:'Roboto',sans-serif;
+   font-weight: bold;
+} 
+
+body{
+  min-height: 100vh;
+  margin: 0;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+.navigation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  height: 70px;
+  background: rgba(18, 18, 18, 0.55);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.55);
+}
+
+
+
+.navigation h1 {
+  display: none;
+}
+
+.pic02 {
+  width: 150px;
+  height: 105px;
+  margin-top: 3px;
+  margin-left: -54px;
+  flex-shrink: 0;
+}
+
+.navigation ul {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  padding: 0;
+  list-style: none;
+}
+
+.navigation li {
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.navigation a {
+  color: #f7f1f1;
+  font-size: 16px;
+  font-family:'Poppins',sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+}
+
+.navigation a:hover,
+.navigation a.active-link {
+  background: #2a1a1f;
+  color: #e63946;
+}
+
+@media (max-width: 900px) {
+  
+  
+  
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   SERVICES SECTION ENHANCEMENTS
+   ========================================= */
+.services-section {
+    max-width: 1200px;
+    margin: 120px auto 60px;
+    padding: 0 30px;
+    text-align: center;
+    flex: 1; /* Para itulak ang footer pababa */
+}
+
+.services-header h2 {
+    font-size: 34px;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.services-header p {
+    color: #ddd;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+/* Service Pillars (High-end feel) */
+.service-pillars {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.pillar {
+    background: rgba(158, 27, 50, 0.9);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Grid & Cards */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.service-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 40px 30px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    border-bottom: 5px solid transparent;
+}
+
+.service-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    border-bottom: 5px solid #9E1B32;
+}
+
+.service-icon {
+    font-size: 3.5rem;
+    color: #9E1B32;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #1a1a1a;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-weight: 400; /* Normal weight for better readability */
+}
+
+/* Features List inside Cards */
+.service-features {
+    text-align: left;
+    margin-top: 15px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.service-features li {
+    font-size: 0.85rem;
+    color: #333;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.service-features li i {
+    color: #9E1B32;
+    font-size: 1rem;
+}
+
+/* Badge Styling */
+.service-badge {
+    position: absolute;
+    top: 20px;
+    right: -35px;
+    background: #9E1B32;
+    color: white;
+    padding: 5px 40px;
+    transform: rotate(45deg);
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+/* Appointment Box CTA */
+.appointment-box {
+    background: rgba(26, 26, 26, 0.9);
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.book-now-btn {
+    background: #9E1B32;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.book-now-btn:hover {
+    background: #fff;
+    color: #9E1B32;
+}
+ 
+.footer{
+	background: transparent;
+	backdrop-filter: blur(10px);
+	color: white;
+	padding: 15px;
+    box-shadow: 0 5px 15px;
+	text-align: center;
+    margin-top: -51px;    
+	bottom: 0;            
+	left: 0;
+	width: 100%;
+	z-index: 1000;
+}
+
+.footer-container{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 15px;
+	width: 100%;
+}
+	.social-icons{
+		display: flex;
+		gap: 20px;
+	}
+	.social-icons a{
+		color: white;
+		font-size: 20px;
+	}
+	.social-icons a:hover{
+		 color: #9E1B32;
+}
+
+/* =========================================
+   RESPONSIVE FIXES
+   ========================================= */
+@media (max-width: 768px) {
+    
+    
+    .appointment-box { text-align: center; justify-content: center; }
+    .footer-container { flex-direction: column; text-align: center; }
+}
+
+/* ===== Global responsive override for all non-home pages ===== */
+html, body {
+  min-height: 100%;
+}
+body {
+  margin: 0 !important;
+  min-height: 100vh !important;
+  background: url("images/road2.webp") no-repeat center center fixed !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  overflow-x: hidden !important;
+  padding-top: 86px;
+}
+
+.navigation {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999 !important;
+  min-height: 70px;
+  height: 70px;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px;
+  padding: 0 28px !important;
+  background: rgba(18, 18, 18, 0.58) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.45) !important;
+  border: 0 !important;
+}
+
+.navigation h1 {
+  display: none !important;
+}
+
+.pic02 {
+  position: static !important;
+  width: 150px !important;
+  height: 105px !important;
+  margin: 3px 0 0 -54px !important;
+  flex: 0 0 auto;
+  z-index: 10000 !important;
+}
+
+.navigation ul {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end;
+  gap: 6px;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  list-style: none !important;
+  flex-wrap: nowrap;
+}
+
+.navigation li {
+  margin: 0 !important;
+}
+
+.navigation a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #f7f1f1 !important;
+  font-size: 16px !important;
+  line-height: 1.1;
+  font-family:'Poppins',sans-serif !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+  padding: 8px 14px !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.navigation a:hover,
+.navigation a.active-link {
+  background: #2a1a1f !important;
+  color: #e63946 !important;
+}
+
+.footer {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  margin: 40px 0 0 !important;
+  width: 100%;
+  background: rgba(18, 18, 18, 0.58) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #fff !important;
+  padding: 14px 18px !important;
+  box-shadow: 0 -4px 15px rgba(0,0,0,0.25);
+}
+
+.footer-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.social-icons a {
+  color: #fff !important;
+}
+.social-icons a:hover {
+  color: #9E1B32 !important;
+}
+
+.supercar-collection,
+.services-section,
+.portfolio-wrapper,
+.about-section,
+.about-section2,
+.about-section3 {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 991px) {
+  body {
+    padding-top: 110px;
+    background-attachment: scroll !important;
+  }
+
+  .navigation {
+    min-height: 96px;
+    height: auto;
+    padding: 8px 14px !important;
+    align-items: flex-start !important;
+    flex-wrap: wrap;
+  }
+
+  .pic02 {
+    width: 122px !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  .navigation ul {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .navigation a {
+    font-size: 13px !important;
+    padding: 7px 10px !important;
+  }
+
+  .supercar-collection,
+  .services-section,
+  .portfolio-wrapper,
+  .about-section {
+    padding-top: 20px !important;
+  }
+
+  .about-section2,
+  .about-section3 {
+    margin-top: 0 !important;
+  }
+
+  .about-container,
+  .about-container2,
+  .about-container3 {
+    width: min(92%, 1000px) !important;
+    padding: 28px !important;
+  }
+
+  .about-container h1,
+  .about-container2 h1,
+  .about-container3 h1 {
+    font-size: 32px !important;
+  }
+
+  .about-container p,
+  .about-container2 p,
+  .about-container3 p {
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+  }
+
+  .footer-container {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    padding-top: 124px;
+  }
+
+  .navigation {
+    min-height: 112px;
+  }
+
+  .navigation a {
+    font-size: 12px !important;
+    padding: 6px 8px !important;
+  }
+
+  .footer {
+    padding: 12px !important;
+  }
+}

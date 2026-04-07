@@ -1,0 +1,151 @@
+*{ margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+	  list-style: none;
+	 text-decoration: none;
+	 font-family:'Roboto',sans-serif;
+   font-weight: bold;
+}
+
+body {
+  background-color: black;
+  min-height: 100vh;
+  overflow-x: hidden;
+
+}
+
+.video-bg {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.video-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 18, 18, 0.6);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center-text {
+  margin-top: 70px;
+  font-size: 65px;
+  font-family:'Montserrat', sans-serif;
+  text-align: center;
+    color: white;
+}
+
+.small-text {
+  margin-bottom: 150px;
+  font-size: 25px;
+  font-family: 'Roboto Slab', serif;
+  text-align: center;
+    color: white;
+}
+
+.navigation {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  background: rgba(18, 18, 18, 0.5);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  z-index: 10;
+  box-shadow: 0 5px 15px;
+  
+}
+
+.navigation h1 {
+  font-family:'Poppins',sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+.navigation ul {
+  display: flex;
+  padding: 25px;
+  list-style: none;
+}
+
+.navigation a {
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.navigation a:hover {
+  background: #2a1a1f;
+  color: #e63946;
+}
+
+.pic02 {
+  
+    margin-top: 3px;  
+    margin-left: -54px;     
+    width: 150px;
+	height: 105px;
+}
+
+.car03 {
+  position: fixed;
+  right: 30px;
+  bottom: 70px;
+  width: 420px;
+  z-index: 7;
+}
+
+.car04 {
+  position: fixed;
+  left: 40px;
+  bottom: 120px;
+  width: 420px;
+  z-index: 5;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: rgba(18, 18, 18, 0.5);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  z-index: 10;
+    color: white;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-icons a {
+  color: white;
+  margin-left: 15px;
+  font-size: 18px;
+}
+
+.social-icons a:hover {
+  color: #9E1B32;
+}
